@@ -1,1 +1,0 @@
-Welcome to the js3-mode wiki!
