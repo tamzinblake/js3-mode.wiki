@@ -1,3 +1,5 @@
+[[Home]] - Installation
+
 To install js3-mode:
 
  1. Download the latest source at https://github.com/thomblake/js3-mode or by cloning the repository at git://github.com/thomblake/js3-mode.git
