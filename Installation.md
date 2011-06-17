@@ -19,3 +19,5 @@ In case you're not sure how to add something to your .emacs include path, here's
 In your .emacs file:
 
     (setq load-path (cons "~/emacs" load-path))
+
+[[Home]]
