@@ -12,10 +12,10 @@ The .emacs file included with the source has an example of setting the mode to s
 
 In case you're not sure how to add something to your .emacs include path, here's an example (unix):
 
-   cd ~
-   mkdir emacs
-   mv js3.el emacs
+    cd ~
+    mkdir emacs
+    mv js3.el emacs
 
 In your .emacs file:
 
-   (setq load-path (cons "~/emacs" load-path))
+    (setq load-path (cons "~/emacs" load-path))
