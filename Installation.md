@@ -10,6 +10,8 @@ To install js3-mode:
 
 The .emacs file included with the source has an example of setting the mode to start for .js files.
 
+You can also run `bin/build` from the repository root if you'd like, which will byte-compile it for you.
+
 ----
 
 In case you're not sure how to add something to your .emacs include path, here's an example (unix):
