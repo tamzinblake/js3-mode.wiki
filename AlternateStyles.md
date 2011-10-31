@@ -2,12 +2,16 @@
 
 This page describes various config options for alternative indentation styles.
 
- * [[AlternateStyles#js3-indent-dots]]
- * [[AlternateStyles#js3-lazy-dots]]
- * [[AlternateStyles#js3-lazy-operators]]
- * [[AlternateStyles#js3-lazy-commas]]
-
 Most indentation should be correct using js3-mode.  It natively supports both standard comma-first and comma-last styles without overthinking it.  However, some indentation styles are inconsistent with others, and so some popular styles can be turned on using config options.
+
+Contents:
+
+ * js3-indent-dots
+ * js3-lazy-dots
+ * js3-lazy-commas
+ * js3-lazy-operators
+
+---
 
 It is recommended that if you use js3-lazy-commas or js3-lazy-operators, then you should use both, due to the funky indentation it causes otherwise
 
