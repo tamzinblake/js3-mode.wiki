@@ -1,10 +1,17 @@
 [[Home]] - AlternateStyles
 
-This page describes the js3-lazy-commas, js3-lazy-operators, and js3-lazy-dots config options.
+This page describes various config options for alternative indentation styles.
+
+ * [[#js3-indent-dots]]
+ * [[#js3-lazy-dots]]
+ * [[#js3-lazy-operators]]
+ * [[#js3-lazy-commas]]
+
+Most indentation should be correct using js3-mode.  It natively supports both standard comma-first and comma-last styles without overthinking it.  However, some indentation styles are inconsistent with others, and so some popular styles can be turned on using config options.
 
 It is recommended that if you use js3-lazy-commas or js3-lazy-operators, then you should use both, due to the funky indentation it causes otherwise
 
-To turn on all 3, add the following to your .emacs file:
+To turn on both, add the following to your .emacs file:
 
 ```elisp
 (custom-set-variables
@@ -12,16 +19,90 @@ To turn on all 3, add the following to your .emacs file:
   ;; If there is more than one, they won't work right.
  '(js3-lazy-commas t)
  '(js3-lazy-operators t)
- '(js3-lazy-dots t)
  '(js3-expr-indent-offset 2)
  '(js3-paren-indent-offset 2)
  '(js3-square-indent-offset 2)
  '(js3-curly-indent-offset 2))
 ```
 
+---
+
+## js3-indent-dots ##
+
+By default, js3-mode does not indent continued expression lines beginning with a dot.  For example:
+
+```javascript
+  this.bind('enterframe', function () {
+    return 1;
+  })
+  .bind('keydown', function (e) {
+    return 2;
+  })
+```
+
+By turning on `js3-indent-dots`, you will have the following style:
+
+```javascript
+  this.bind('enterframe', function () {
+    return 1;
+  })
+      .bind('keydown', function (e) {
+    return 2;
+  })
+```
+
+`js3-lazy-dots`, described below, will do this:
+
+```javascript
+  this.bind('enterframe', function () {
+    return 1;
+  })
+    .bind('keydown', function (e) {
+    return 2;
+  })
+```
+
+Turn this on by putting the following in your .emacs file:
+
+```elisp
+(custom-set-variables
+  ;; Your init file should contain only one such instance.
+  ;; If there is more than one, they won't work right.
+ '(js3-indent-dots t)
+```
+
+---
+
+## js3-lazy-dots ##
+
+By default, js3-mode supports the following dot-first style with `js3-indent-dots`: (indent to the previous dot)
+
+```javascript
+foo.bar()
+   .baz()
+```
+
+By also turning on `js3-lazy-dots`, you can use the following style: (indent once)
+
+```javascript
+foo.bar()
+  .baz()
+```
+
+Turn this on by putting the following in your .emacs file:
+
+```elisp
+(custom-set-variables
+  ;; Your init file should contain only one such instance.
+  ;; If there is more than one, they won't work right.
+ '(js3-indent-dots t)
+ '(js3-lazy-dots t)
+```
+
+
 ## js3-lazy-commas ##
 
-By default, js3-mode supports the following comma-first style:
+By default, `js3-mode` supports the following comma-first style:
 
 ```javascript
 var obj1 = { prop1: { prop1: "val1"
@@ -31,7 +112,7 @@ var obj1 = { prop1: { prop1: "val1"
            }
 ```
 
-By turning on js3-lazy-commas with the recommended settings, you can use the following style:
+By turning on `js3-lazy-commas` with the recommended settings, you can use the following style:
 
 ```javascript
 var obj2 = {
@@ -58,7 +139,7 @@ Turn this on by putting the following in your .emacs file:
 
 ## js3-lazy-operators ##
 
-By default, js3-mode supports the following operator-first style:
+By default, `js3-mode` supports the following operator-first style:
 
 ```javascript
 var result1 = ( 5
@@ -68,7 +149,7 @@ var result1 = ( 5
               )
 ```
 
-By turning on js3-lazy-operators with the recommended settings, you can use the following style:
+By turning on `js3-lazy-operators` with the recommended settings, you can use the following style:
 
 ```javascript
 var result2 = (
@@ -90,31 +171,6 @@ Turn this on by putting the following in your .emacs file:
  '(js3-paren-indent-offset 2)
  '(js3-square-indent-offset 2)
  '(js3-curly-indent-offset 2))
-```
-
-## js3-lazy-dots ##
-
-By default, js3-mode supports the following dot-first style: (indent to the previous dot)
-
-```javascript
-foo.bar()
-   .baz()
-```
-
-By turning on js3-lazy-dots, you can use the following style: (indent once)
-
-```javascript
-foo.bar()
-  .baz()
-```
-
-Turn this on by putting the following in your .emacs file:
-
-```elisp
-(custom-set-variables
-  ;; Your init file should contain only one such instance.
-  ;; If there is more than one, they won't work right.
- '(js3-lazy-dots t)
 ```
 
 ---
