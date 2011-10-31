@@ -2,10 +2,10 @@
 
 This page describes various config options for alternative indentation styles.
 
- * [[#js3-indent-dots]]
- * [[#js3-lazy-dots]]
- * [[#js3-lazy-operators]]
- * [[#js3-lazy-commas]]
+ * [[AlternateStyles#js3-indent-dots]]
+ * [[AlternateStyles#js3-lazy-dots]]
+ * [[AlternateStyles#js3-lazy-operators]]
+ * [[AlternateStyles#js3-lazy-commas]]
 
 Most indentation should be correct using js3-mode.  It natively supports both standard comma-first and comma-last styles without overthinking it.  However, some indentation styles are inconsistent with others, and so some popular styles can be turned on using config options.
 
@@ -24,8 +24,6 @@ To turn on both, add the following to your .emacs file:
  '(js3-square-indent-offset 2)
  '(js3-curly-indent-offset 2))
 ```
-
----
 
 ## js3-indent-dots ##
 
@@ -70,8 +68,6 @@ Turn this on by putting the following in your .emacs file:
   ;; If there is more than one, they won't work right.
  '(js3-indent-dots t)
 ```
-
----
 
 ## js3-lazy-dots ##
 
