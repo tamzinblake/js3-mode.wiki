@@ -8,6 +8,8 @@ However, I would really like to hear if you have any issues, even just "I want i
 
 As one might expect, issues are tracked at https://github.com/thomblake/js3-mode/issues
 
+And I do accept pull requests for obvious bugfixes.  Remember to make the changes to the files in the `/lib` folder.
+
 ----
 
 [[Home]]

@@ -4,7 +4,7 @@ A chimeric fork of js-mode (included with emacs 24) and [js2-mode](http://code.g
 
  * [[Installation]]
  * [[About]]
- * [[AlternateStyles]]
+ * [[Features]]
  * [[Contributing]]
  * [[Compatibility]]
  * [[Credits]]

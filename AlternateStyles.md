@@ -10,6 +10,7 @@ Contents:
  * js3-lazy-dots
  * js3-lazy-commas
  * js3-lazy-operators
+ * js3-lazy-semicolons
 
 ---
 
@@ -135,6 +136,37 @@ Turn this on by putting the following in your .emacs file:
  '(js3-paren-indent-offset 2)
  '(js3-square-indent-offset 2)
  '(js3-curly-indent-offset 2))
+```
+
+## js3-lazy-semicolons ##
+
+By default, `js3-mode` supports the following style for `for` loop defs broken up into lines with leading semicolons:
+
+```javascript
+for ( i = 0
+    ; i < 10
+    ; i++
+    ) { }
+```
+
+By turning on `js3-lazy-semicolons` with the recommended settings, you can use the following style:
+
+```javascript
+for (
+    i = 0
+  ; i < 10
+  ; i++
+  ) { }
+```
+
+Turn this on by putting the following in your .emacs file:
+
+```elisp
+(custom-set-variables
+  ;; Your init file should contain only one such instance.
+  ;; If there is more than one, they won't work right.
+ '(js3-lazy-semicolons t)
+ '(js3-paren-indent-offset 2))
 ```
 
 ## js3-lazy-operators ##
