@@ -14,7 +14,7 @@ Contents:
 To tell js3-mode about globals that shouldn't be marked as undeclared variables, include the following in the first line of your file:
 
 ```javascript
-/* globals foo bar */
+/* global foo bar */
 ```
 
 The above declaration states that `foo` and `bar` are global variables from another file.
