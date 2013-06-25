@@ -10,6 +10,7 @@ It should not be necessary anymore to use 'lazy commas' mode and friends.  Wanti
 
 Contents:
 
+ * js3-consistent-level-indent-inner-bracket
  * js3-indent-dots
  * js3-lazy-dots
  * js3-lazy-commas
@@ -33,6 +34,10 @@ To turn on both, add the following to your .emacs file:
  '(js3-square-indent-offset 2)
  '(js3-curly-indent-offset 2))
 ```
+
+## js3-consistent-level-indent-inner-bracket
+
+This basically turns off all the fancy indentation used in js3-mode, and mostly just tries to indent everything by one step from its parent.
 
 ## js3-indent-dots ##
 
