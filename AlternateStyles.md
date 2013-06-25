@@ -4,6 +4,10 @@ This page describes various config options for alternative indentation styles.
 
 Most indentation should be correct using js3-mode.  It natively supports both standard comma-first and comma-last styles without overthinking it.  However, some indentation styles are inconsistent with others, and so some popular styles can be turned on using config options.
 
+## Note
+
+It should not be necessary anymore to use 'lazy commas' mode and friends.  Wanting this behavior should be more or less auto-detected and naturally supported.
+
 Contents:
 
  * js3-indent-dots
