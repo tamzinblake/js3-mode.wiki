@@ -1,4 +1,4 @@
-[[Home]] - AlternateStyles
+[[Home]] - Alternate Styles
 
 This page describes various config options for alternative indentation styles.
 
